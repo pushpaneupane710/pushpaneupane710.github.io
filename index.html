@@ -314,6 +314,38 @@ section {
     gap: 9px;
     margin-top: 15px;
 }
+    
+/* TECHNICAL SKILLS BADGES */
+
+.skill-category {
+    margin-bottom: 30px;
+}
+
+.skill-category h3 {
+    color: var(--secondary);
+    margin-bottom: 13px;
+    font-size: 19px;
+}
+
+.skill-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.skill-badges img {
+    height: 22px;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.skill-methods {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
 
 /* PROJECTS */
 
@@ -720,34 +752,134 @@ footer {
     </div>
 </section>
 
+    
 <!-- TECHNICAL SKILLS -->
 
 <section id="skills">
     <div class="container">
 
-        <h2 class="section-title">Technical Skills</h2>
+        <h2 class="section-title">🛠️ Technical Skills</h2>
 
-        <div class="skills-tags">
-            <span class="tag">Python</span>
-            <span class="tag">Pandas</span>
-            <span class="tag">NumPy</span>
-            <span class="tag">Excel</span>
-            <span class="tag">SQL</span>
-            <span class="tag">Power BI</span>
-            <span class="tag">Tableau</span>
-            <span class="tag">Streamlit</span>
-            <span class="tag">DAX</span>
-            <span class="tag">Scikit-learn</span>
-            <span class="tag">Machine Learning</span>
-            <span class="tag">AI</span>
-            <span class="tag">LLMs</span>
-            <span class="tag">MySQL</span>
-            <span class="tag">SQLite</span>
-            <span class="tag">SQL Joins</span>
-            <span class="tag">Data Cleaning</span>
-            <span class="tag">Git</span>
-            <span class="tag">GitHub</span>
-            
+        <!-- PROGRAMMING LANGUAGES -->
+        <div class="skill-category">
+            <h3>💻 Programming Languages</h3>
+
+            <div class="skill-badges">
+                <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+                <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL">
+            </div>
+        </div>
+
+        <!-- DATA ANALYTICS -->
+        <div class="skill-category">
+            <h3>📊 Data Analytics & Processing</h3>
+
+            <div class="skill-badges">
+                <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas">
+                <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy">
+                <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel">
+                <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
+            </div>
+
+            <p class="skill-methods">
+                <strong>Methods:</strong>
+                Data Cleaning · Data Transformation · Exploratory Data Analysis (EDA) ·
+                ETL · Statistical Analysis · KPI Development · Business Insights
+            </p>
+        </div>
+
+        <!-- ETL -->
+        <div class="skill-category">
+            <h3>⚙️ Data Engineering & ETL</h3>
+
+            <div class="skill-badges">
+                <img src="https://img.shields.io/badge/REST_API-009688?style=flat-square&logo=fastapi&logoColor=white" alt="REST API">
+                <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
+                <img src="https://img.shields.io/badge/Requests-2CA5E0?style=flat-square&logo=python&logoColor=white" alt="Requests">
+            </div>
+
+            <p class="skill-methods">
+                <strong>Methods:</strong>
+                Data Extraction · Data Transformation · Data Loading · API Integration ·
+                Data Validation · Data Quality Checks · Pipeline Development · Logging
+            </p>
+        </div>
+
+        <!-- MACHINE LEARNING -->
+        <div class="skill-category">
+            <h3>🤖 Machine Learning</h3>
+
+            <div class="skill-badges">
+                <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn">
+                <img src="https://img.shields.io/badge/Machine_Learning-3776AB?style=flat-square&logo=python&logoColor=white" alt="Machine Learning">
+            </div>
+
+            <p class="skill-methods">
+                <strong>Methods:</strong>
+                Classification · Regression · Model Evaluation · Feature Engineering
+            </p>
+        </div>
+
+        <!-- LLMs & AGENTIC AI -->
+        <div class="skill-category">
+            <h3>💬 LLMs & Agentic AI</h3>
+
+            <div class="skill-badges">
+                <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama">
+                <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic">
+                <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
+            </div>
+
+            <p class="skill-methods">
+                <strong>Methods:</strong>
+                AI Agents · Tool Calling · Agent Orchestration · Prompt Engineering ·
+                Agentic Workflows · LLM Integration · Function Calling ·
+                Thought–Action–Observation · Multi-Agent Concepts · Local LLM Inference
+            </p>
+        </div>
+
+        <!-- DATA VISUALISATION -->
+        <div class="skill-category">
+            <h3>📈 Data Visualisation & Business Intelligence</h3>
+
+            <div class="skill-badges">
+                <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI">
+                <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly">
+                <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white" alt="Matplotlib">
+                <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white" alt="Seaborn">
+                <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau">
+            </div>
+
+            <p class="skill-methods">
+                <strong>Methods:</strong>
+                Interactive Dashboards · Data Storytelling · KPI Reporting ·
+                DAX · Business Performance Analysis · Data Visualisation
+            </p>
+        </div>
+
+        <!-- DEVELOPMENT TOOLS -->
+        <div class="skill-category">
+            <h3>⚙️ Development Tools & Platforms</h3>
+
+            <div class="skill-badges">
+                <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+                <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+                <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter">
+                <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code">
+                <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black" alt="Google Colab">
+                <img src="https://img.shields.io/badge/uv-Python_Environment-6E9F18?style=flat-square&logo=python&logoColor=white" alt="uv">
+            </div>
+        </div>
+
+        <!-- LANGUAGES -->
+        <div class="skill-category">
+            <h3>🇩🇰 Languages</h3>
+
+            <div class="skill-badges">
+                <img src="https://img.shields.io/badge/English-Professional_Communication-2563EB?style=flat-square" alt="English">
+                <img src="https://img.shields.io/badge/Danish-Currently_Learning-ED2939?style=flat-square" alt="Danish">
+                <img src="https://img.shields.io/badge/Nepali-Language-16A34A?style=flat-square" alt="Nepali">
+            </div>
         </div>
 
     </div>
